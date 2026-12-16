@@ -1,0 +1,6 @@
+{
+  "name": "Teranga Events",
+  "description": "Agence événementielle spécialisée dans l'organisation de mariages, cérémonies, conférences et événements professionnels à Dakar et au Sénégal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
