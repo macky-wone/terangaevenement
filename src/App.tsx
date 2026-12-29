@@ -43,10 +43,10 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#F9F8F6] text-[#141618]">
+    <div className="min-h-screen flex flex-col bg-[#FFF8F0] text-[#2B1210]">
       <a
         href="#contenu-principal"
-        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:px-4 focus:py-2 focus:bg-[#0F5132] focus:text-white focus:rounded-md text-sm font-medium"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:px-4 focus:py-2 focus:bg-[#D9480F] focus:text-white focus:rounded-xl text-sm font-medium"
       >
         Aller au contenu principal
       </a>

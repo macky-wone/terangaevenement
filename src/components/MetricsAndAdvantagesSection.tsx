@@ -4,11 +4,11 @@ export function MetricsAndAdvantagesSection() {
   return (
     <section id="avantages" className="scroll-mt-20">
       {/* Deep Obsidian Key Figures Band */}
-      <div className="bg-[#111315] text-white py-16 lg:py-20">
+      <div className="bg-[#4A0E1E] text-white py-16 lg:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-10 border-b border-white/15">
             <div>
-              <p className="text-sm font-medium text-[#D6B46C] tracking-[0.01em] mb-2">
+              <p className="text-sm font-medium text-[#FFC857] tracking-[0.01em] mb-2">
                 Chiffres clés
               </p>
               <h2 className="font-serif text-[clamp(1.85rem,3vw,2.6rem)] font-semibold leading-tight tracking-tight text-white">
@@ -24,7 +24,7 @@ export function MetricsAndAdvantagesSection() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-10 pt-10">
             {KEY_METRICS.map((metric) => (
               <div key={metric.label} className="flex flex-col">
-                <span className="font-serif text-4xl sm:text-5xl font-semibold text-[#E5C989] lining-nums tabular-nums leading-none mb-3">
+                <span className="font-serif text-4xl sm:text-5xl font-semibold text-[#FFC857] lining-nums tabular-nums leading-none mb-3">
                   {metric.value}
                 </span>
                 <span className="text-sm font-semibold text-white tracking-[0.01em] mb-1.5">
@@ -40,17 +40,17 @@ export function MetricsAndAdvantagesSection() {
       </div>
 
       {/* Why Choose Teranga Events — 2x2 Architectural Grid */}
-      <div className="py-20 lg:py-28 bg-white border-b border-[#E4E0D8]">
+      <div className="py-20 lg:py-28 bg-white border-b border-[#F3DCC4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
             <div className="lg:col-span-4">
-              <p className="text-sm font-medium text-[#9A7127] mb-3">
+              <p className="text-sm font-medium text-[#B45309] mb-3">
                 Pourquoi nous choisir
               </p>
-              <h2 className="font-serif text-[clamp(2rem,3vw,2.75rem)] font-semibold leading-[1.12] tracking-tight text-[#141618] mb-5">
+              <h2 className="font-serif text-[clamp(2rem,3vw,2.75rem)] font-semibold leading-[1.12] tracking-tight text-[#2B1210] mb-5">
                 La sérénité d’une agence engagée à vos côtés.
               </h2>
-              <p className="text-base leading-[1.68] text-[#52575C]">
+              <p className="text-base leading-[1.68] text-[#6B4A40]">
                 Confier un événement majeur exige autant de confiance humaine que de méthode. Voici
                 les quatre engagements qui encadrent chacune de nos missions.
               </p>
@@ -60,15 +60,15 @@ export function MetricsAndAdvantagesSection() {
               {ADVANTAGES.map((item) => (
                 <div
                   key={item.index}
-                  className="pt-6 border-t border-[#E4E0D8] flex flex-col justify-start"
+                  className="pt-6 border-t border-[#F3DCC4] flex flex-col justify-start"
                 >
-                  <span className="font-serif text-xl font-semibold text-[#9A7127] lining-nums tabular-nums mb-2">
+                  <span className="font-serif text-xl font-semibold text-[#B45309] lining-nums tabular-nums mb-2">
                     {item.index}
                   </span>
-                  <h3 className="text-base font-semibold text-[#141618] mb-2.5 leading-snug">
+                  <h3 className="text-base font-semibold text-[#2B1210] mb-2.5 leading-snug">
                     {item.title}
                   </h3>
-                  <p className="text-sm leading-[1.7] text-[#52575C]">
+                  <p className="text-sm leading-[1.7] text-[#6B4A40]">
                     {item.description}
                   </p>
                 </div>

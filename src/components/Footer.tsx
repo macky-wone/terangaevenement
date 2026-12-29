@@ -22,7 +22,7 @@ const SOCIAL_LINKS = [
 
 export function Footer({ onSelectService }: FooterProps) {
   return (
-    <footer className="bg-[#111315] text-white/85 border-t border-white/10">
+    <footer className="bg-[#4A0E1E] text-white/85 border-t border-white/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 pb-12 border-b border-white/10">
           {/* Column 1: Agency Identity */}
@@ -41,7 +41,7 @@ export function Footer({ onSelectService }: FooterProps) {
                   href={social.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-white/75 hover:text-[#E5C989] transition-colors"
+                  className="text-white/75 hover:text-[#FFC857] transition-colors"
                 >
                   {social.name}
                 </a>
@@ -105,7 +105,7 @@ export function Footer({ onSelectService }: FooterProps) {
               <p>
                 <a
                   href={`mailto:${AGENCY_CONTACT.email}`}
-                  className="text-white hover:text-[#E5C989] transition-colors"
+                  className="text-white hover:text-[#FFC857] transition-colors"
                 >
                   {AGENCY_CONTACT.email}
                 </a>

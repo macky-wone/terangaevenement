@@ -123,59 +123,59 @@ export function QuoteSection({ selectedServiceId, onServiceChange }: QuoteSectio
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
           {/* Left Column: Direct Contact Info & 3-Step Commitment */}
           <div className="lg:col-span-5">
-            <p className="text-sm font-medium text-[#9A7127] mb-3">
+            <p className="text-sm font-medium text-[#B45309] mb-3">
               Demander un devis
             </p>
-            <h2 className="font-serif text-[clamp(2rem,3.2vw,2.9rem)] font-semibold leading-[1.12] tracking-tight text-[#141618] mb-5">
+            <h2 className="font-serif text-[clamp(2rem,3.2vw,2.9rem)] font-semibold leading-[1.12] tracking-tight text-[#2B1210] mb-5">
               Parlons de votre prochain événement.
             </h2>
-            <p className="text-base leading-[1.68] text-[#52575C] mb-10">
+            <p className="text-base leading-[1.68] text-[#6B4A40] mb-10">
               Partagez-nous vos grandes lignes : type de réception, période envisagée et nombre
               d’invités. Notre équipe revient vers vous sous 48 heures ouvrées.
             </p>
 
             {/* 3-Step Commitment */}
-            <div className="space-y-5 pb-9 border-b border-[#E4E0D8]">
+            <div className="space-y-5 pb-9 border-b border-[#F3DCC4]">
               {STEPS.map((step) => (
                 <div key={step.num} className="flex items-baseline gap-4">
-                  <span className="font-serif text-lg font-semibold text-[#9A7127] lining-nums tabular-nums shrink-0">
+                  <span className="font-serif text-lg font-semibold text-[#B45309] lining-nums tabular-nums shrink-0">
                     {step.num}
                   </span>
                   <div>
-                    <h3 className="text-sm font-semibold text-[#141618]">{step.title}</h3>
-                    <p className="text-sm text-[#52575C] mt-0.5">{step.detail}</p>
+                    <h3 className="text-sm font-semibold text-[#2B1210]">{step.title}</h3>
+                    <p className="text-sm text-[#6B4A40] mt-0.5">{step.detail}</p>
                   </div>
                 </div>
               ))}
             </div>
 
             {/* Agency Contact Coordinates */}
-            <div className="pt-8 space-y-3.5 text-sm text-[#52575C]">
+            <div className="pt-8 space-y-3.5 text-sm text-[#6B4A40]">
               <p className="flex items-start gap-3">
-                <MapPin className="w-4 h-4 text-[#0F5132] shrink-0 mt-1" aria-hidden="true" />
+                <MapPin className="w-4 h-4 text-[#D9480F] shrink-0 mt-1" aria-hidden="true" />
                 <span>{AGENCY_CONTACT.address}</span>
               </p>
               <p className="flex items-center gap-3">
-                <Phone className="w-4 h-4 text-[#0F5132] shrink-0" aria-hidden="true" />
+                <Phone className="w-4 h-4 text-[#D9480F] shrink-0" aria-hidden="true" />
                 <span className="tabular-nums">
                   {AGENCY_CONTACT.phone} · {AGENCY_CONTACT.mobile}
                 </span>
               </p>
               <p className="flex items-center gap-3">
-                <Mail className="w-4 h-4 text-[#0F5132] shrink-0" aria-hidden="true" />
+                <Mail className="w-4 h-4 text-[#D9480F] shrink-0" aria-hidden="true" />
                 <a
                   href={`mailto:${AGENCY_CONTACT.email}`}
-                  className="text-[#141618] font-medium hover:text-[#0F5132] transition-colors"
+                  className="text-[#2B1210] font-medium hover:text-[#D9480F] transition-colors"
                 >
                   {AGENCY_CONTACT.email}
                 </a>
               </p>
-              <p className="text-xs text-[#52575C] pt-1">{AGENCY_CONTACT.hours}</p>
+              <p className="text-xs text-[#6B4A40] pt-1">{AGENCY_CONTACT.hours}</p>
             </div>
           </div>
 
           {/* Right Column: Interactive Validated Quote Form */}
-          <div className="lg:col-span-7 bg-white border border-[#E4E0D8] rounded-lg p-6 sm:p-10">
+          <div className="lg:col-span-7 bg-white border border-[#F3DCC4] rounded-3xl p-6 sm:p-10">
             {submittedQuote ? (
               <div
                 role="status"
@@ -183,44 +183,44 @@ export function QuoteSection({ selectedServiceId, onServiceChange }: QuoteSectio
                 data-testid="quote-confirmation"
                 className="py-6"
               >
-                <div className="flex items-center gap-3 text-[#0F5132] mb-4">
+                <div className="flex items-center gap-3 text-[#D9480F] mb-4">
                   <CheckCircle2 className="w-6 h-6 shrink-0" aria-hidden="true" />
                   <span className="text-sm font-semibold">Demande de devis enregistrée</span>
                 </div>
 
-                <h3 className="font-serif text-3xl font-semibold text-[#141618] mb-3">
+                <h3 className="font-serif text-3xl font-semibold text-[#2B1210] mb-3">
                   Merci {submittedQuote.fullName}.
                 </h3>
 
-                <p className="text-sm sm:text-base leading-relaxed text-[#52575C] mb-8">
+                <p className="text-sm sm:text-base leading-relaxed text-[#6B4A40] mb-8">
                   Votre dossier a bien été transmis à notre équipe. Un chef de projet vous
                   contactera à l’adresse{' '}
-                  <strong className="font-semibold text-[#141618]">{submittedQuote.email}</strong>{' '}
+                  <strong className="font-semibold text-[#2B1210]">{submittedQuote.email}</strong>{' '}
                   sous 48 heures ouvrées pour planifier votre entretien découverte.
                 </p>
 
-                <dl className="grid grid-cols-1 sm:grid-cols-2 gap-5 py-6 border-y border-[#E4E0D8] mb-8 text-sm">
+                <dl className="grid grid-cols-1 sm:grid-cols-2 gap-5 py-6 border-y border-[#F3DCC4] mb-8 text-sm">
                   <div>
-                    <dt className="text-xs text-[#52575C]">Référence de dossier</dt>
-                    <dd className="font-semibold text-[#141618] mt-1 tabular-nums">
+                    <dt className="text-xs text-[#6B4A40]">Référence de dossier</dt>
+                    <dd className="font-semibold text-[#2B1210] mt-1 tabular-nums">
                       {submittedQuote.reference}
                     </dd>
                   </div>
                   <div>
-                    <dt className="text-xs text-[#52575C]">Type d’événement</dt>
-                    <dd className="font-semibold text-[#141618] mt-1">
+                    <dt className="text-xs text-[#6B4A40]">Type d’événement</dt>
+                    <dd className="font-semibold text-[#2B1210] mt-1">
                       {submittedQuote.serviceTitle}
                     </dd>
                   </div>
                   <div>
-                    <dt className="text-xs text-[#52575C]">Date souhaitée</dt>
-                    <dd className="font-semibold text-[#141618] mt-1">
+                    <dt className="text-xs text-[#6B4A40]">Date souhaitée</dt>
+                    <dd className="font-semibold text-[#2B1210] mt-1">
                       {formatFrenchDate(submittedQuote.eventDate)}
                     </dd>
                   </div>
                   <div>
-                    <dt className="text-xs text-[#52575C]">Participants estimés</dt>
-                    <dd className="font-semibold text-[#141618] mt-1 tabular-nums">
+                    <dt className="text-xs text-[#6B4A40]">Participants estimés</dt>
+                    <dd className="font-semibold text-[#2B1210] mt-1 tabular-nums">
                       {submittedQuote.guestCount} invités
                     </dd>
                   </div>
@@ -229,18 +229,18 @@ export function QuoteSection({ selectedServiceId, onServiceChange }: QuoteSectio
                 <button
                   type="button"
                   onClick={handleReset}
-                  className="px-5 py-2.5 text-sm font-semibold text-[#141618] bg-[#F2F0EC] hover:bg-[#E4E0D8] rounded-md transition-colors cursor-pointer"
+                  className="px-5 py-2.5 text-sm font-semibold text-[#2B1210] bg-[#FDE8D3] hover:bg-[#F3DCC4] rounded-xl transition-colors cursor-pointer"
                 >
                   Envoyer une nouvelle demande
                 </button>
               </div>
             ) : (
               <form onSubmit={handleSubmit} noValidate className="space-y-6">
-                <div className="pb-4 border-b border-[#E4E0D8]">
-                  <h3 className="font-serif text-2xl font-semibold text-[#141618]">
+                <div className="pb-4 border-b border-[#F3DCC4]">
+                  <h3 className="font-serif text-2xl font-semibold text-[#2B1210]">
                     Formulaire de demande de devis
                   </h3>
-                  <p className="text-xs text-[#52575C] mt-1">
+                  <p className="text-xs text-[#6B4A40] mt-1">
                     Tous les champs sont requis pour préparer une première estimation pertinente.
                   </p>
                 </div>
@@ -248,7 +248,7 @@ export function QuoteSection({ selectedServiceId, onServiceChange }: QuoteSectio
                 {hasErrors && (
                   <div
                     role="alert"
-                    className="flex items-start gap-3 p-4 rounded-md bg-[#FDF2F2] border border-[#E5B4B4] text-[#8A1C1C] text-sm"
+                    className="flex items-start gap-3 p-4 rounded-xl bg-[#FDF2F2] border border-[#E5B4B4] text-[#8A1C1C] text-sm"
                   >
                     <AlertCircle className="w-5 h-5 shrink-0 mt-0.5" aria-hidden="true" />
                     <span>
@@ -262,7 +262,7 @@ export function QuoteSection({ selectedServiceId, onServiceChange }: QuoteSectio
                   <div>
                     <label
                       htmlFor="quote-fullname"
-                      className="block text-sm font-medium text-[#141618] mb-1.5"
+                      className="block text-sm font-medium text-[#2B1210] mb-1.5"
                     >
                       Nom complet
                     </label>
@@ -276,10 +276,10 @@ export function QuoteSection({ selectedServiceId, onServiceChange }: QuoteSectio
                       onChange={(e) => updateField('fullName', e.target.value)}
                       aria-invalid={Boolean(errors.fullName)}
                       aria-describedby={errors.fullName ? 'error-fullname' : undefined}
-                      className={`w-full px-3.5 py-2.5 text-sm rounded-md bg-white border transition-colors ${
+                      className={`w-full px-3.5 py-2.5 text-sm rounded-xl bg-white border transition-colors ${
                         errors.fullName
                           ? 'border-[#B91C1C]'
-                          : 'border-[#D8D3C8] hover:border-[#9A958B] focus:border-[#0F5132]'
+                          : 'border-[#EBCDAE] hover:border-[#C9A394] focus:border-[#D9480F]'
                       }`}
                     />
                     {errors.fullName && (
@@ -292,7 +292,7 @@ export function QuoteSection({ selectedServiceId, onServiceChange }: QuoteSectio
                   <div>
                     <label
                       htmlFor="quote-email"
-                      className="block text-sm font-medium text-[#141618] mb-1.5"
+                      className="block text-sm font-medium text-[#2B1210] mb-1.5"
                     >
                       Adresse e-mail
                     </label>
@@ -306,10 +306,10 @@ export function QuoteSection({ selectedServiceId, onServiceChange }: QuoteSectio
                       onChange={(e) => updateField('email', e.target.value)}
                       aria-invalid={Boolean(errors.email)}
                       aria-describedby={errors.email ? 'error-email' : undefined}
-                      className={`w-full px-3.5 py-2.5 text-sm rounded-md bg-white border transition-colors ${
+                      className={`w-full px-3.5 py-2.5 text-sm rounded-xl bg-white border transition-colors ${
                         errors.email
                           ? 'border-[#B91C1C]'
-                          : 'border-[#D8D3C8] hover:border-[#9A958B] focus:border-[#0F5132]'
+                          : 'border-[#EBCDAE] hover:border-[#C9A394] focus:border-[#D9480F]'
                       }`}
                     />
                     {errors.email && (
@@ -324,7 +324,7 @@ export function QuoteSection({ selectedServiceId, onServiceChange }: QuoteSectio
                   <div>
                     <label
                       htmlFor="quote-phone"
-                      className="block text-sm font-medium text-[#141618] mb-1.5"
+                      className="block text-sm font-medium text-[#2B1210] mb-1.5"
                     >
                       Téléphone
                     </label>
@@ -338,10 +338,10 @@ export function QuoteSection({ selectedServiceId, onServiceChange }: QuoteSectio
                       onChange={(e) => updateField('phone', e.target.value)}
                       aria-invalid={Boolean(errors.phone)}
                       aria-describedby={errors.phone ? 'error-phone' : undefined}
-                      className={`w-full px-3.5 py-2.5 text-sm rounded-md bg-white border transition-colors ${
+                      className={`w-full px-3.5 py-2.5 text-sm rounded-xl bg-white border transition-colors ${
                         errors.phone
                           ? 'border-[#B91C1C]'
-                          : 'border-[#D8D3C8] hover:border-[#9A958B] focus:border-[#0F5132]'
+                          : 'border-[#EBCDAE] hover:border-[#C9A394] focus:border-[#D9480F]'
                       }`}
                     />
                     {errors.phone && (
@@ -354,7 +354,7 @@ export function QuoteSection({ selectedServiceId, onServiceChange }: QuoteSectio
                   <div>
                     <label
                       htmlFor="quote-service"
-                      className="block text-sm font-medium text-[#141618] mb-1.5"
+                      className="block text-sm font-medium text-[#2B1210] mb-1.5"
                     >
                       Type d’événement
                     </label>
@@ -364,7 +364,7 @@ export function QuoteSection({ selectedServiceId, onServiceChange }: QuoteSectio
                       value={formData.serviceId}
                       onChange={(e) => updateField('serviceId', e.target.value as ServiceId)}
                       aria-invalid={Boolean(errors.serviceId)}
-                      className="w-full px-3.5 py-2.5 text-sm rounded-md bg-white border border-[#D8D3C8] hover:border-[#9A958B] focus:border-[#0F5132] transition-colors"
+                      className="w-full px-3.5 py-2.5 text-sm rounded-xl bg-white border border-[#EBCDAE] hover:border-[#C9A394] focus:border-[#D9480F] transition-colors"
                     >
                       {SERVICES.map((service) => (
                         <option key={service.id} value={service.id}>
@@ -379,7 +379,7 @@ export function QuoteSection({ selectedServiceId, onServiceChange }: QuoteSectio
                   <div>
                     <label
                       htmlFor="quote-date"
-                      className="block text-sm font-medium text-[#141618] mb-1.5"
+                      className="block text-sm font-medium text-[#2B1210] mb-1.5"
                     >
                       Date souhaitée
                     </label>
@@ -391,10 +391,10 @@ export function QuoteSection({ selectedServiceId, onServiceChange }: QuoteSectio
                       onChange={(e) => updateField('eventDate', e.target.value)}
                       aria-invalid={Boolean(errors.eventDate)}
                       aria-describedby={errors.eventDate ? 'error-date' : undefined}
-                      className={`w-full px-3.5 py-2.5 text-sm rounded-md bg-white border transition-colors tabular-nums ${
+                      className={`w-full px-3.5 py-2.5 text-sm rounded-xl bg-white border transition-colors tabular-nums ${
                         errors.eventDate
                           ? 'border-[#B91C1C]'
-                          : 'border-[#D8D3C8] hover:border-[#9A958B] focus:border-[#0F5132]'
+                          : 'border-[#EBCDAE] hover:border-[#C9A394] focus:border-[#D9480F]'
                       }`}
                     />
                     {errors.eventDate && (
@@ -407,7 +407,7 @@ export function QuoteSection({ selectedServiceId, onServiceChange }: QuoteSectio
                   <div>
                     <label
                       htmlFor="quote-guests"
-                      className="block text-sm font-medium text-[#141618] mb-1.5"
+                      className="block text-sm font-medium text-[#2B1210] mb-1.5"
                     >
                       Nombre d’invités estimé
                     </label>
@@ -422,10 +422,10 @@ export function QuoteSection({ selectedServiceId, onServiceChange }: QuoteSectio
                       onChange={(e) => updateField('guestCount', e.target.value)}
                       aria-invalid={Boolean(errors.guestCount)}
                       aria-describedby={errors.guestCount ? 'error-guests' : undefined}
-                      className={`w-full px-3.5 py-2.5 text-sm rounded-md bg-white border transition-colors tabular-nums ${
+                      className={`w-full px-3.5 py-2.5 text-sm rounded-xl bg-white border transition-colors tabular-nums ${
                         errors.guestCount
                           ? 'border-[#B91C1C]'
-                          : 'border-[#D8D3C8] hover:border-[#9A958B] focus:border-[#0F5132]'
+                          : 'border-[#EBCDAE] hover:border-[#C9A394] focus:border-[#D9480F]'
                       }`}
                     />
                     {errors.guestCount && (
@@ -439,7 +439,7 @@ export function QuoteSection({ selectedServiceId, onServiceChange }: QuoteSectio
                 <div>
                   <label
                     htmlFor="quote-message"
-                    className="block text-sm font-medium text-[#141618] mb-1.5"
+                    className="block text-sm font-medium text-[#2B1210] mb-1.5"
                   >
                     Détails de votre projet
                   </label>
@@ -452,10 +452,10 @@ export function QuoteSection({ selectedServiceId, onServiceChange }: QuoteSectio
                     onChange={(e) => updateField('message', e.target.value)}
                     aria-invalid={Boolean(errors.message)}
                     aria-describedby={errors.message ? 'error-message' : undefined}
-                    className={`w-full px-3.5 py-2.5 text-sm rounded-md bg-white border transition-colors resize-y ${
+                    className={`w-full px-3.5 py-2.5 text-sm rounded-xl bg-white border transition-colors resize-y ${
                       errors.message
                         ? 'border-[#B91C1C]'
-                        : 'border-[#D8D3C8] hover:border-[#9A958B] focus:border-[#0F5132]'
+                        : 'border-[#EBCDAE] hover:border-[#C9A394] focus:border-[#D9480F]'
                     }`}
                   />
                   {errors.message && (
@@ -466,12 +466,12 @@ export function QuoteSection({ selectedServiceId, onServiceChange }: QuoteSectio
                 </div>
 
                 <div className="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                  <p className="text-xs text-[#52575C]">
+                  <p className="text-xs text-[#6B4A40]">
                     Devis gratuit et sans engagement · Confidentialité garantie.
                   </p>
                   <button
                     type="submit"
-                    className="px-6 py-3 text-sm font-semibold text-white bg-[#0F5132] hover:bg-[#0B3D26] rounded-md transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer"
+                    className="px-6 py-3 text-sm font-semibold text-white bg-[#D9480F] hover:bg-[#B23A0B] rounded-xl transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer"
                   >
                     Envoyer ma demande de devis
                   </button>

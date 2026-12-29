@@ -48,13 +48,13 @@ export function ServicesSection({
         {/* Section Header + Interactive Segmented Filter */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-14">
           <div className="max-w-2xl">
-            <p className="text-sm font-medium text-[#9A7127] mb-3">
+            <p className="text-sm font-medium text-[#B45309] mb-3">
               Nos domaines d’expertise
             </p>
-            <h2 className="font-serif text-[clamp(2rem,3.2vw,2.9rem)] font-semibold leading-[1.12] tracking-tight text-[#141618] mb-4">
+            <h2 className="font-serif text-[clamp(2rem,3.2vw,2.9rem)] font-semibold leading-[1.12] tracking-tight text-[#2B1210] mb-4">
               Quatre métiers, une seule exigence d’exécution.
             </h2>
-            <p className="text-base leading-[1.65] text-[#52575C]">
+            <p className="text-base leading-[1.65] text-[#6B4A40]">
               Découvrez nos prestations sur mesure pour vos célébrations privées et vos temps forts
               corporate. Sélectionnez une offre pour pré-remplir votre demande de devis.
             </p>
@@ -63,7 +63,7 @@ export function ServicesSection({
           <div
             role="tablist"
             aria-label="Filtrer les offres par catégorie"
-            className="inline-flex items-center gap-1 p-1 bg-[#EFECE6] rounded-lg self-start lg:self-auto max-w-full overflow-x-auto"
+            className="inline-flex items-center gap-1 p-1 bg-[#FDEBD8] rounded-3xl self-start lg:self-auto max-w-full overflow-x-auto"
           >
             {FILTER_TABS.map((tab) => {
               const isActive = activeFilter === tab.id;
@@ -74,10 +74,10 @@ export function ServicesSection({
                   role="tab"
                   aria-selected={isActive}
                   onClick={() => setActiveFilter(tab.id)}
-                  className={`px-3.5 sm:px-4 py-2 text-xs sm:text-sm font-medium rounded-md transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer ${
+                  className={`px-3.5 sm:px-4 py-2 text-xs sm:text-sm font-medium rounded-xl transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer ${
                     isActive
-                      ? 'bg-white text-[#141618] shadow-xs'
-                      : 'text-[#52575C] hover:text-[#141618]'
+                      ? 'bg-white text-[#2B1210] shadow-xs'
+                      : 'text-[#6B4A40] hover:text-[#2B1210]'
                   }`}
                 >
                   {tab.label}
@@ -98,14 +98,14 @@ export function ServicesSection({
               <article
                 key={service.id}
                 id={`service-${service.id}`}
-                className={`scroll-mt-24 flex flex-col bg-white rounded-lg border transition-colors duration-200 overflow-hidden ${
+                className={`scroll-mt-24 flex flex-col bg-white rounded-3xl border transition-colors duration-200 overflow-hidden ${
                   isHighlighted
-                    ? 'border-[#0F5132] ring-1 ring-[#0F5132]/25'
-                    : 'border-[#E4E0D8]'
+                    ? 'border-[#D9480F] ring-1 ring-[#D9480F]/25'
+                    : 'border-[#F3DCC4]'
                 }`}
               >
                 {/* 4:3 Editorial Photograph */}
-                <div className="aspect-[16/10] bg-[#EFECE6] overflow-hidden">
+                <div className="aspect-[16/10] bg-[#FDEBD8] overflow-hidden">
                   <ResilientImage
                     src={service.image}
                     alt={service.imageAlt}
@@ -118,31 +118,31 @@ export function ServicesSection({
                 <div className="p-6 sm:p-8 flex flex-col flex-1 justify-between">
                   <div>
                     {/* Quiet Unboxed Metadata Line (Zero Pills) */}
-                    <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-[#52575C] mb-3">
-                      <span className="font-medium text-[#141618]">{service.category}</span>
-                      <span aria-hidden="true" className="text-[#9A7127]">·</span>
+                    <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-[#6B4A40] mb-3">
+                      <span className="font-medium text-[#2B1210]">{service.category}</span>
+                      <span aria-hidden="true" className="text-[#B45309]">·</span>
                       <span className="tabular-nums">{service.capacityRange}</span>
-                      <span aria-hidden="true" className="text-[#9A7127]">·</span>
+                      <span aria-hidden="true" className="text-[#B45309]">·</span>
                       <span>{service.leadTime}</span>
                     </div>
 
-                    <h3 className="font-serif text-2xl sm:text-[28px] font-semibold tracking-tight text-[#141618] mb-3">
-                      <span className="text-[#9A7127] mr-2 lining-nums tabular-nums">{service.index}</span>
+                    <h3 className="font-serif text-2xl sm:text-[28px] font-semibold tracking-tight text-[#2B1210] mb-3">
+                      <span className="text-[#B45309] mr-2 lining-nums tabular-nums">{service.index}</span>
                       {service.title}
                     </h3>
 
-                    <p className="text-sm sm:text-[15px] leading-[1.68] text-[#52575C] mb-6">
+                    <p className="text-sm sm:text-[15px] leading-[1.68] text-[#6B4A40] mb-6">
                       {service.description}
                     </p>
 
-                    <ul className="space-y-2.5 pt-5 border-t border-[#E4E0D8] mb-7">
+                    <ul className="space-y-2.5 pt-5 border-t border-[#F3DCC4] mb-7">
                       {service.deliverables.map((item) => (
                         <li
                           key={item}
-                          className="flex items-start gap-2.5 text-sm text-[#141618]/90 leading-snug"
+                          className="flex items-start gap-2.5 text-sm text-[#2B1210]/90 leading-snug"
                         >
                           <Check
-                            className="w-4 h-4 text-[#0F5132] shrink-0 mt-0.5"
+                            className="w-4 h-4 text-[#D9480F] shrink-0 mt-0.5"
                             aria-hidden="true"
                           />
                           <span>{item}</span>
@@ -155,7 +155,7 @@ export function ServicesSection({
                     <button
                       type="button"
                       onClick={() => onRequestServiceQuote(service.id)}
-                      className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-semibold text-[#0F5132] bg-[#F2F0EC] hover:bg-[#0F5132] hover:text-white rounded-md transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer"
+                      className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-semibold text-[#D9480F] bg-[#FDE8D3] hover:bg-[#D9480F] hover:text-white rounded-xl transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer"
                     >
                       <span>{SERVICE_CTA_LABELS[service.id]}</span>
                       <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
